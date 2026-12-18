@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
