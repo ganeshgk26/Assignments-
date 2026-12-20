@@ -1,37 +1,81 @@
+// 1.	Temperature of a city in degrees Celsius: 25.5
 let cityTemperature = 25.5;
-console.log("Temperature of city:",cityTemperature);
+console.log("City Temperature:", cityTemperature);
+// 2.	Whether a customer has placed an order: true or false
+let hasPlacedOrder = true;
+console.log("Has Placed Order:", hasPlacedOrder);
 
-let order = true;
-console.log("Customer placed order:",order);
+// 3.	Person's phone number: "123-456-7890"
+let phoneNumber = "123-456-7890";
+console.log("Phone Number:", phoneNumber);
 
-let number = "1234567890";
-console.log("phone number:",number);
+// 4.	Amount of money in a customer's bank account: 1000.50
+let bankAccountBalance = 1000.50;
+console.log("Bank Account Balance:", bankAccountBalance);
 
-let balance = 1000.50;
-console.log("money in banks account :",balance);
+// 5.	Person's email address: "john.doe@example.com"
+let emailAddress = "john.doe@example.com";
+console.log("Email Address:", emailAddress);
 
-let email = "ganesh26th1996@gmail.com"
-console.log("email address:",email);
+// 6.	Coordinates of a location (latitude, longitude): 37.7749, -122.4194
+let coordinates = { latitude: 37.7749, longitude: -122.4194 };
+console.log("Coordinates:", coordinates.latitude, coordinates.longitude);
 
-let coordinates ={latitude:37.779, longitude:-122.419};
-console.log("coordinates:",coordinates.latitude,coordinates.longitude);
-
+// 7.	Person's marital status: true or false
 let isMarried = true;
-console.log("Martial status:",isMarried);
+console.log("Marital Status:", isMarried);
 
-let occupation = "software Engineer";
-console.log("Occupation :",occupation);
+// 8.	Person's occupation: "Software Engineer"
+let occupation = "Software Engineer";
+console.log("Occupation:", occupation);
 
-let favouriteColor = "red";
-console.log("favourite color:",favouriteColor);
+// 9.	Person's favourite colour: "Blue"
+let favouriteColour = "Blue";
+console.log("Favourite Colour:", favouriteColour);
 
-let currentYear = 2025;
-console.log("current year:",currentYear);
+// 10.	Current year: 2023
+let currentYear = 2023;
+console.log("Current Year:", currentYear);
 
-let followersCount = 100000;
-console.log("followers count:",followersCount);
+// 11.	Number of followers on a social media platform: 1,000,000
+let followersCount = "1,000,000";
+console.log("Followers Count:", followersCount);
 
+// 12.	Rating of a movie: 7.5
+let movieRating = 7.5;
+console.log("Movie Rating:", movieRating);
 
+// 13.	Person's blood type: 'A'
+let bloodType = 'A';
+console.log("Blood Type:", bloodType);
+
+// 14.	Title of a book: "To Kill a Mockingbird"
+let bookTitle = "To Kill a Mockingbird";
+console.log("Book Title:", bookTitle);
+
+// 15.	Number of employees in a company: 500
+let employeeCount = 500;
+console.log("Employee Count:", employeeCount);
+
+// 16.	Time of an event: 2:30 PM
+let eventTime = "2:30 PM";
+console.log("Event Time:", eventTime);
+
+// 17.	Name of a country: "United States"
+let countryName = "United States";
+console.log("Country Name:", countryName);
+
+// 18.	Person's eye color: "Brown"
+let eyeColor = "Brown";
+console.log("Eye Color:", eyeColor);
+
+// 19.	Person's birthplace: "New York City"
+let birthplace = "New York City";
+console.log("Birthplace:", birthplace);
+
+// 20.	Distance between two cities: 200.5
+let distanceBetweenCities = 200.5;
+console.log("Distance Between Cities:", distanceBetweenCities);
 
 
 
